@@ -1,4 +1,4 @@
-# Kavach Setu v2.0: Developer API Reverse Proxy & Gatekeeper Portal
+# Kavach Setu: Developer API Reverse Proxy & Gatekeeper Portal
 
 > 🚀 **Live Demo:** [https://kavach-setu.onrender.com](https://kavach-setu.onrender.com)
 
