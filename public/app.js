@@ -585,7 +585,7 @@ function renderChart(metricsData) {
                 const bStart = bucketStarts[k];
                 const bEnd = bStart + intervalMs;
                 if (itemMs >= bStart && itemMs < bEnd) {
-                    if (item.status === 200 || (item.status >= 200 && item.status < 300)) {
+                    if (item.status >= 200 && item.status < 400) {
                         successes[k] += count;
                     } else if (item.status === 429) {
                         failures[k] += count;
@@ -767,7 +767,7 @@ async function runStressTest() {
 
         let badgeClass = 'badge-status-paused';
         let statusLabel = `${status}`;
-        if (status === 200 || (status >= 200 && status < 300)) {
+        if (status >= 200 && status < 400) {
             badgeClass = 'badge-status-200';
             statusLabel = `${status} ALLOWED`;
         } else if (status === 429) {
